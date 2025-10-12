@@ -1,4 +1,5 @@
 //https://youtu.be/7gNTMvduExI
+//https://www.youtube.com/watch?v=-otK1Jd0tOw
 let pantallas = 0;
 let textos = [];
 let imagenes = [];
